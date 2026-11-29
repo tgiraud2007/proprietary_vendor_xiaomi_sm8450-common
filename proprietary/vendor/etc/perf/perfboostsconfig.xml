@@ -1257,5 +1257,10 @@
         <Config
             Id="0x000010B0" Type="0" Enable="true" Timeout="0" Target="taro,cape,ukee"
             Resources="0x40804000, 0xFFF, 0x40804100, 0xFFF, 0x40804200, 0xFFF" />
+
+    <!-- EXPENSIVE_RENDERING: keep GPU min_freq at 364 MHz during heavy GPU/blur rendering -->
+        <Config
+            Id="0x000010A5" Enable="true" Timeout="0" Target="taro,cape,ukee"
+            Resources="0x4280C000, 364" />
     </PerfBoost>
 </BoostConfigs>
