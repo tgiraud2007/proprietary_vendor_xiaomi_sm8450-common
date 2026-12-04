@@ -7,7 +7,7 @@ service vendor.camera-provider /vendor/bin/hw/vendor.qti.camera.provider-service
     group audio camera input drmrpc oem_2907 oem_2993
     ioprio rt 4
     capabilities SYS_NICE
-    task_profiles CameraServiceCapacity HighPerformance ProcessCapacityHigh
+    task_profiles CameraServiceCapacity CameraServicePerformance
 
 on boot
     chown cameraserver camera /sys/module/camera/parameters/cam_error_inject
